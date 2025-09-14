@@ -34,7 +34,8 @@ out/
 /.nb-gradle/
 
 ### VS Code ###
-.vscode/
 
 ### Kotlin ###
 .kotlin
+config.bat
+node_modules
